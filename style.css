@@ -1,0 +1,40 @@
+
+body{
+    text-align: center;
+    background-color: black;
+}
+h1,h3{
+    color: white;
+    /* font-family: 'Lucida Handwriting', cursive; */
+}
+.btn{
+    height:200px;
+    width:200px;
+    border-radius: 14px;
+    border:6px solid black;
+    margin:2.5rem;
+    
+}
+
+.box-container{
+    display:flex;
+    justify-content: center;
+}
+
+.red{
+    background-color: rgba(243, 69, 69, 0.8);
+}
+
+.yellow{
+    background-color: rgb(247, 169, 44);
+}
+.green{
+    background-color:rgb(38, 176, 156);
+}
+.purple{
+    background-color:  rgb(78, 138, 212);
+}
+
+.flash{
+    background-color: white;
+}
